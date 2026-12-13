@@ -1,0 +1,577 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Barlow", sans-serif;
+}
+       /* navbar */
+.Container{
+    width: 100%;
+    padding: 0 152px;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+}    
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    border-bottom: 0.69px solid #E2E8F0;
+}
+.Container .logo{
+    width: 157px;
+    height: 24px;
+    top: 22px;
+    left: 100px;
+    gap: 5px;
+} 
+.Container i{
+    color:#1576D6;    
+}
+.Container .span{
+    font-family: Barlow;
+    font-weight: 400px;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    color: #25292C;
+    gap: 2px;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.links{
+    display: flex;
+    width: 467px;
+    height: 19px;
+    gap: 48px;
+}
+.Container .links li a{
+    color: #25292C;
+}
+.Container .links li a:hover{
+    color: #1576D6;
+}
+button{
+    width: 94px;
+    height: 40px;
+    gap: 10px;
+    border: none;
+    border-radius: 6px;
+    border-width: 1px;
+    padding:10px 18px;
+    color: #1576D6;
+    background: #FFFFFC;
+    border: 1px solid #1576D6 ;
+    cursor: pointer;
+}
+.bttn{
+    border: 1px solid #1576D6 ;
+    background: #1576D6;
+    color:#FFFFFC ;
+}
+       /* hero section */
+.hero_cont {
+    width: 100%;
+    min-height: 500px;
+    opacity: 1;
+    border-radius: 10px;
+    padding: 5px 100px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    position: relative;
+}
+.hero_cont img{
+    width: 1200px;
+    height: 500px;
+    padding: 0;
+    margin: 0;
+    border-radius: 8px;
+    object-fit: cover;
+    display: block;
+    background: #0000004D;
+    filter:brightness(70%)
+}
+ .hero_cont .description{
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+ }
+.hero_cont .description h2{
+    font-family: Barlow;
+    font-weight: 700px;
+    font-style: Bold;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color:#FFFFFC;
+}
+.hero_cont .description p{
+    font-family: Barlow;
+    font-weight: 400px;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: 2%;
+    text-align: center;
+    color: #FFFFFC;
+}
+        /* search bar */
+.hero_cont .search-bar-container{
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    padding: 15px 25px;
+    gap: 15px;
+    opacity: 1;
+    background: #FFFFFC;
+    box-shadow: 0px 4px 37px 0px #00000026;
+    position: absolute;
+    top: 90%;
+}
+.hero_cont .search-bar-container .search-cont{
+    width: 200px;
+    height: 43px;
+    top: 558px;
+    left: 217px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    border-radius: 4px;
+    padding: 12px 11px;
+    background: #F2F2F2;
+    color: #25292C;
+    gap: 10px;
+    opacity: 1;
+}
+.search-btn{
+    background: #1576D6;
+    color:#FFFFFC ;
+}
+           /* warning */
+.warning{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    width: 1200px;
+    height: 60px;
+    top: 662px;
+    left: 100px;
+    border-radius: 8px;
+    opacity: 1;
+    margin : 80px; 
+    padding: 24px;
+    gap: 5px;
+    color: #333333;
+    background: #F4C123;
+}
+         /* why_us */
+.why_us{
+    width: 1240px;
+    height: 296px;
+    padding: 10px 100px;
+    opacity: 1;
+    display: flex;
+    position: relative;
+    padding: 10px 100px;
+}
+.why_us h2{
+    position: absolute;
+    font-family: Barlow;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 28px;
+    line-height: 45px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #25292C;
+}
+.card_container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.card_container .cards{
+    width: 23%;
+    padding: 70px;
+    border-radius: 8px;
+    text-align: center;
+    position: relative;
+}
+.card_container .cards .icon{
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    left: 80px;
+    top: 20px;
+    margin-top: 50px;
+}
+.card_container .cards .description_card h3{
+   width: 153px;
+    height: 27px;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color:  #25292C;
+    margin-top: 80px;
+    text-align: start;
+    justify-content: flex-start;
+    display: flex;
+} 
+.card_container .cards .description_card p{
+    width: 241px;
+    height: 48px;
+    font-family: Barlow;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #25292C;
+    padding-top: 30px;
+    text-align: start;
+    justify-content: flex-start;
+    display: flex;
+}
+         /* Enjoy */
+.Enjoy-container{
+    width: 1240px;
+    height: 403px;
+    top: 1140px;
+    left: 100px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 100px;
+}
+.Enjoy-container h2{
+    font-family: Barlow;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #25292C;
+}
+.Enjoy-container p{
+    font-family: Barlow;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 2%;
+    color: #333333;
+    padding-top: 20px;
+}
+.Enjoy-container .Enjoy-cards{
+    width: 100%;
+    flex-wrap: nowrap;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.Enjoy-container .Enjoy-cards img{
+    width: 295px;
+    height: 220px;
+    top: 122px;
+    border-radius: 10px;
+    object-fit: cover;
+    display: block;
+    margin-top: 20px;
+}
+.Enjoy-container .Enjoy-cards img:hover{
+    transform: scale(1.05);
+    border: 1px solid #1576D6;
+}
+.Enjoy-container .Enjoy-cards h3{
+    font-family: Barlow;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    align-items: flex-start;
+    justify-content: flex-start;
+    display: flex;
+    margin-top: 20px;
+}
+.Enjoy-container .Enjoy-cards span{
+    font-family: Barlow;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    color: #25292C;
+    align-items: flex-start;
+    justify-content: flex-start;
+    display: flex;
+    padding-top: 10px;
+}
+           /* Next-trip */
+.Next-trip > h2{
+    font-family: Barlow;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #25292C;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-top: 50px !important;
+    padding: 10px 100px;
+}
+.Next-trip .trip-container{
+    min-width:( 100% , 1240px);
+    height: 403px;
+    top: 1140px;
+    left: 100px;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    justify-content: center;
+    display: flex;
+    padding: 10px 100px;
+    gap: 20px;
+}
+.Next-trip .card-trip{
+    width: 100%;
+    flex-wrap: nowrap;
+    display: flex;
+    position: relative;
+}
+.Next-trip .card-trip img{
+    min-width: (100% , 200px);
+    height: 280px;
+    top: 56px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-top: 20px;
+    display: block;
+    overflow: hidden;
+}
+.Next-trip .card-trip .details{
+    position: absolute;
+    top: 150px;
+    left: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: self-start;
+    text-align: start;
+    margin-top: 20px;
+}
+.Next-trip .card-trip .details h2{
+    font-family: Barlow;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    margin-bottom: 10px;
+    display: block;
+    justify-content: flex-start;
+    align-items: self-start;
+    text-align: start;
+}
+.Next-trip .card-trip .details p{
+    font-family: Barlow;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 2%;
+    color: #FFFFFF;
+}
+        /* Popular hotels */
+.Popular-container{
+    width: 1240px;
+    height: 403px;
+    top: 1140px;
+    left: 100px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    display: flex;
+    flex-direction: column;
+    margin: 10px 100px;
+}
+.Popular-container h2{
+    font-family: Barlow;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #25292C;
+}
+.Popular-container .Popular-cards{
+    width: 100%;
+    flex-wrap: nowrap;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.Popular-container .Popular-cards img{
+    width: 295px;
+    height: 220px;
+    top: 122px;
+    border-radius: 10px;
+    object-fit: cover;
+    display: block;
+    margin-top: 20px;
+}
+.Popular-container .Popular-cards img:hover{
+    transform: scale(1.05);
+    border: 1px solid #1576D6;
+}
+.Popular-container .Popular-cards h3{
+    font-family: Barlow;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #25292C;
+    align-items: flex-start;
+    justify-content: flex-start;
+    display: flex;
+    margin-top: 20px;
+}
+.Popular-container .Popular-cards span{
+   font-family: Barlow;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    color: #25292C;
+    align-items: flex-start;
+    justify-content: flex-start;
+    display: flex;
+    padding-top: 10px;
+}
+   /* Popular things to do */
+.things-container{
+    width: 1240px;
+    height: 595px;
+    top: 2476px;
+    left: 100px;
+    padding: 10px 100px;
+}
+.popular-title{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 20px;
+}
+.things-container .things-cards{
+   display: grid;
+   grid-template-columns: repeat(4 , 1fr);
+   grid-template-rows: repeat(2 , 1fr);
+   gap: 15px; 
+}
+.things-container .things-cards .things-card-1 {
+    display: block;
+    flex-direction: column;
+}
+.things-container .things-cards .thing-card-3{                                                                                                             
+    display: flex;
+
+}
+.things-container .things-cards .thing-cards-4{
+    display: block;
+    flex-direction: column;
+}
+.things-container .things-cards .thing-cards-5{
+    display: flex;
+}
+    /* Our Footprints  */
+.Our-Footprints h2{
+   font-family: Barlow;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 28px;
+    line-height: 45px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color:#25292C;
+}
+.Footprints_container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    gap: 20px;
+}
+.Footprints_container .cards{
+    width: 23%;
+    padding: 70px;
+    border-radius: 8px;
+    text-align: center;
+}
+.Footprints_container .cards .icon{
+    width: 5px;
+    height: 5px;
+    left: 80px;
+    top: 20px;
+    margin-top: 50px;
+    display: block;
+}
+.Footprints_container.cards .description_card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.Footprints_container.cards .description_card h3{
+    font-family: Barlow;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 37.66px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color:#25292C;
+    margin-top: 80px;
+    text-align: start;
+    justify-content: flex-start;
+    display: flex;
+} 
+.Footprints_container .cards .description_card span{
+   font-family: Barlow;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14.65px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color:#25292C;
+    padding-top: 30px;
+    text-align: start;
+    justify-content: flex-start;
+    display: flex;
+}
